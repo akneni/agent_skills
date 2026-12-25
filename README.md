@@ -1,28 +1,26 @@
-# general_skills
+# agent_skills
 
 A collection of [Agent Skills](https://skills.sh/) installable via `npx skills`.
 
 ## Installation
 
-### From a GitHub repository
-
-Once pushed to GitHub (replace `<owner>/<repo>` with your repository):
+### From GitHub
 
 ```bash
 # List available skills
-npx skills add <owner>/<repo> --list
+npx skills add akneni/agent_skills --list
 
 # Install all skills
-npx skills add <owner>/<repo>
+npx skills add akneni/agent_skills
 
 # Install a specific skill
-npx skills add <owner>/<repo> --skill irr-loop
+npx skills add akneni/agent_skills --skill irr-loop
 ```
 
 ### From a local directory
 
 ```bash
-npx skills add /path/to/general_skills
+npx skills add /path/to/agent_skills
 ```
 
 ## Available Skills
